@@ -1,0 +1,293 @@
+/* General styling */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7d9bc;
+  margin: 0;
+  padding:0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  min-width: 320px;
+}
+
+/* Navbar */
+.navbar {
+  background: #eee4db;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px 0;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  /* border-radius: 20px; */
+  width: 100vw;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  position: absolute;
+  left: 30px;
+  color: #222;
+}
+.logo span {
+  color: #ff6b3d; /* Accent color */
+}
+
+/* Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  /* gap: 25px; */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  color: #333;
+  transition: 0.3s;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+.nav-links li a:hover,
+.nav-links li a.active {
+  background: #f4eeee;
+  color: #000;
+}
+
+/* Mobile Menu */
+.menu-toggle {
+  display: none;
+}
+
+@media screen and (max-width: 1052px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #fff;
+    width: 200px;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    display: none;
+    transform: translateX(45%);
+  }
+  .nav-links.show {
+    display: flex;
+    
+  }
+  .menu-toggle {
+    display: block;
+    font-size: 22px;
+    cursor: pointer;
+    position: absolute;
+    right: 5%;
+  }
+}
+
+/* Container */
+.container {
+  /* max-width: 90px; */
+  width: 90%;
+  margin-top: 80px;
+  position: absolute;
+  text-align: center;
+  justify-content: center;
+  
+}
+
+/* Titles */
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  margin-bottom: 50px;
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 18px;
+  margin-right: 30px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #222;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Button */
+.btn {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #444;
+}
+
+/* Success message */
+.success {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: green;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+  display: none;
+}
+
+/* AI Response Box */
+.ai-response {
+  background: linear-gradient(135deg, #fff8f0, #ffe6d5);
+  border-left: 6px solid #ff6b3d;
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.ai-response h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #ff6b3d;
+}
+
+.ai-response h5 {
+  text-align: left; 
+  font-size: 15px;
+}
+
+.ai-response ul {
+  text-align: left; 
+}
+
+.ai-response li {
+  word-wrap: break-word;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Map Section */
+#mapSection {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  text-align: left;
+}
+
+#map {
+  height: 300px;
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+#placesList {
+  font-size: 14px;
+  color: #333;
+}
+
+#placesList ul {
+  list-style: none;
+  padding: 0;
+}
+
+#placesList li {
+  background: #fff8f0;
+  border-left: 5px solid #ff6b3d;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
